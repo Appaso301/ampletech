@@ -18,7 +18,7 @@ import { PortfolioComponent } from "./portfolio/portfolio.component";
 })
 export class AppComponent {
 isPopupVisible = false;
-  title = "smartech";
+  title = "AmpleTech";
 
   lastScrollTop = 0;
   showHeader = true;

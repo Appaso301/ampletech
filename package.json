@@ -1,5 +1,5 @@
 {
-  "name": "smartech",
+  "name": "AmpleTech",
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
@@ -7,7 +7,7 @@
     "build": "ng build",
     "watch": "ng build --watch --configuration development",
     "test": "ng test",
-    "serve:ssr:smartech": "node dist/smartech/server/server.mjs"
+    "serve:ssr:AmpleTech": "node dist/AmpleTech/server/server.mjs"
   },
   "private": true,
   "dependencies": {
@@ -23,7 +23,7 @@
     "@fortawesome/fontawesome-free": "^6.7.2",
     "express": "^4.18.2",
     "rxjs": "~7.8.0",
-    "smartech": "file:",
+    "AmpleTech": "file:",
     "tslib": "^2.3.0",
     "zone.js": "~0.15.0"
   },
